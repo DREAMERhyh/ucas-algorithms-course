@@ -1,0 +1,23 @@
+
+graph G {
+  bgcolor="white";
+  layout=neato;
+  node [fontname="Times New Roman", fontsize=17, shape=circle,
+        width=.68, fixedsize=true, penwidth=1.7];
+  edge [penwidth=2.6];
+
+  1 [pos="0,1.3!"];
+  2 [pos="-1.05,0!"];
+  3 [pos="0,0!", peripheries=2, penwidth=2.8];
+  4 [pos="1.45,0!"];
+
+  1 -- 2 [style=solid];
+  2 -- 3 [style=solid];
+  3 -- 1 [style=solid];
+  3 -- 4 [style=dotted, penwidth=2.4];
+
+  label="粗实线 = 点双 A {1,2,3}　点线 = 点双 B {3,4}\n双圈点 3 = 割点：同时属于两个点双";
+  labelloc="b"; labeljust="c";
+  fontname="Microsoft YaHei"; fontsize=14;
+  pad=0.3;
+}

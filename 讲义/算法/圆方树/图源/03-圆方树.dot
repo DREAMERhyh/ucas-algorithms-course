@@ -1,0 +1,26 @@
+
+digraph G {
+  bgcolor="white";
+  node [fontname="Times New Roman", fontsize=16];
+  edge [penwidth=1.7, arrowhead=none];
+
+  A [label="A", shape=box, style="rounded,filled", fillcolor="#d9d9d9",
+     width=.7, fixedsize=true, penwidth=1.7];
+  B [label="B", shape=box, style="rounded,filled", fillcolor="#d9d9d9",
+     width=.7, fixedsize=true, penwidth=1.7];
+
+  1 [shape=circle, width=.68, fixedsize=true, penwidth=1.7];
+  2 [shape=circle, width=.68, fixedsize=true, penwidth=1.7];
+  3 [shape=circle, width=.68, fixedsize=true, penwidth=2.6, peripheries=2];
+  4 [shape=circle, width=.68, fixedsize=true, penwidth=1.7];
+
+  A -> 1; A -> 2; A -> 3;
+  B -> 3; B -> 4;
+
+  { rank=same; 1; 2; 3; }
+
+  label="灰底方框 = 点双，圆圈 = 原图的点\n双圈 3 连着两个方点 → 割点（一眼可见！）";
+  labelloc="b";
+  fontname="Microsoft YaHei"; fontsize=14;
+  pad=0.3;
+}

@@ -1,0 +1,17 @@
+
+graph G {
+  bgcolor="white";
+  node [fontname="Times New Roman", fontsize=17, shape=circle,
+        width=.68, fixedsize=true, penwidth=1.7];
+  edge [penwidth=1.7];
+
+  1 -- 2; 2 -- 3; 3 -- 4;
+
+  2 [peripheries=2, penwidth=2.6];
+  3 [peripheries=2, penwidth=2.6];
+
+  label="链 1-2-3-4：每条边各自成一个点双；双圈 2、3 是割点";
+  labelloc="b";
+  fontname="Microsoft YaHei"; fontsize=14;
+  pad=0.3;
+}

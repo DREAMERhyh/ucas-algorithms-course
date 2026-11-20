@@ -1,0 +1,11 @@
+# 编译产物
+*.exe
+*.o
+*.obj
+
+# 临时文件
+tempCodeRunnerFile.cpp
+in.txt
+
+# 工具缓存
+.playwright-cli/

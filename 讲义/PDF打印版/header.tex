@@ -1,0 +1,20 @@
+% ── 符号与字体（黑白打印用）────────────────────────────
+\usepackage{xeCJK}
+% Times 没有的中文符号交给宋体渲染
+\xeCJKDeclareCharClass{CJK}{"2460 -> "24FF, "2500 -> "257F, "25A0 -> "25FF, "2605 -> "2606}
+\setCJKmonofont{SimSun}
+
+% ── 代码块：白底细框，可跨页 ────────────────────────────
+\usepackage{fvextra}
+\fvset{fontsize=\small}
+\RecustomVerbatimEnvironment{Highlighting}{Verbatim}{breaklines,commandchars=\\\{\}}
+\usepackage[breakable,skins]{tcolorbox}
+\newtcolorbox{codebox}[0]{breakable, colback=white, colframe=black!50, boxrule=0.4pt, left=1.2mm, right=1.2mm, top=0.8mm, bottom=0.8mm}
+\renewenvironment{Shaded}{\begin{codebox}}{\end{codebox}}
+
+% ── 引用块：左侧竖线（黑白打印辨识度高）─────────────────
+\renewenvironment{quote}{\begin{tcolorbox}[enhanced, breakable, colback=white, colframe=black, boxrule=0pt, borderline west={1.2pt}{0pt}{black}, left=2.5mm, right=1mm, top=0.6mm, bottom=0.6mm]}{\end{tcolorbox}}
+
+% ── 其他 ────────────────────────────────────────────
+\usepackage{enumitem}
+\setlist{itemsep=2pt, topsep=3pt}

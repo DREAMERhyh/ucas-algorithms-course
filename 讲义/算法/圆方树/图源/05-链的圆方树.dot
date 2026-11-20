@@ -1,0 +1,25 @@
+
+digraph G {
+  bgcolor="white";
+  rankdir=LR;
+  node [fontname="Times New Roman", fontsize=16];
+  edge [penwidth=1.7, arrowhead=none];
+
+  1 [shape=circle, width=.68, fixedsize=true, penwidth=1.7];
+  a [label="a", shape=box, style="rounded,filled", fillcolor="#d9d9d9",
+     width=.6, fixedsize=true, penwidth=1.7];
+  2 [shape=circle, width=.68, fixedsize=true, penwidth=2.6, peripheries=2];
+  b [label="b", shape=box, style="rounded,filled", fillcolor="#d9d9d9",
+     width=.6, fixedsize=true, penwidth=1.7];
+  3 [shape=circle, width=.68, fixedsize=true, penwidth=2.6, peripheries=2];
+  c [label="c", shape=box, style="rounded,filled", fillcolor="#d9d9d9",
+     width=.6, fixedsize=true, penwidth=1.7];
+  4 [shape=circle, width=.68, fixedsize=true, penwidth=1.7];
+
+  1 -> a -> 2 -> b -> 3 -> c -> 4;
+
+  label="链的圆方树还是链：圆点—方点—圆点…交替";
+  labelloc="b";
+  fontname="Microsoft YaHei"; fontsize=14;
+  pad=0.3;
+}

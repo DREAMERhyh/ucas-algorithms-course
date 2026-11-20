@@ -1,0 +1,24 @@
+
+digraph G {
+  bgcolor="white";
+  node [fontname="Times New Roman", fontsize=15];
+  edge [penwidth=1.6, arrowhead=none];
+
+  // 方点（浅蓝方块）
+  A [label="A", shape=box, style="rounded,filled", fillcolor="#cfe6ff",
+     width=.62, fixedsize=true, penwidth=1.6];
+  B [label="B", shape=box, style="rounded,filled", fillcolor="#cfe6ff",
+     width=.62, fixedsize=true, penwidth=1.6];
+
+  // 圆点（原图的点；3 是割点，用红色标出）
+  1 [shape=circle, width=.6, fixedsize=true, penwidth=1.6];
+  2 [shape=circle, width=.6, fixedsize=true, penwidth=1.6];
+  3 [shape=circle, width=.6, fixedsize=true, penwidth=2.6,
+     color="#cc0000", fontcolor="#cc0000"];
+  4 [shape=circle, width=.6, fixedsize=true, penwidth=1.6];
+
+  A -> 1; A -> 2; A -> 3;
+  B -> 3; B -> 4;
+
+  { rank=same; 1; 2; 3; }
+}
